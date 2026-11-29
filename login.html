@@ -1,0 +1,24 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="theme-color" content="#080d1b"><title>Login | AOS Studio</title>
+<style>
+:root{--bg:#080d1b;--line:#2a3c5c;--text:#eef4ff;--muted:#a9b7d0;--blue:#668fff;--cyan:#45d6d0}*{box-sizing:border-box}
+body{margin:0;min-height:100vh;display:grid;place-items:center;padding:22px;background:radial-gradient(ellipse at 50% 0%,#1c3767,transparent 48%),var(--bg);color:var(--text);font:15px/1.5 system-ui,Arial}
+.wrap{width:min(440px,100%)}.brand{display:flex;justify-content:center;align-items:center;gap:11px;font-weight:900;letter-spacing:.08em;margin-bottom:25px}.mark{width:42px;height:42px;border-radius:13px;background:linear-gradient(135deg,var(--blue),var(--cyan));display:grid;place-items:center;color:#07101d;font-size:22px}.brand small{display:block;color:var(--muted);font-size:10px;letter-spacing:.17em}
+.card{background:linear-gradient(150deg,#14213a,#0e172a);border:1px solid var(--line);border-radius:22px;padding:27px}.eyebrow{text-align:center;color:#7de1dc;font-size:11px;font-weight:800;letter-spacing:.14em;text-transform:uppercase}h1{text-align:center;font-size:29px;margin:8px 0}.sub{text-align:center;color:var(--muted);font-size:13px;margin:0 0 24px}
+label{display:block;font-size:13px;font-weight:700;margin:14px 0 6px}input{width:100%;padding:13px 14px;border:1px solid #354968;border-radius:11px;background:#091326;color:white;font:inherit}
+button{width:100%;border-radius:11px;padding:13px;margin-top:17px;font-weight:850;cursor:pointer}.primary{border:0;background:linear-gradient(100deg,var(--blue),var(--cyan));color:#07101d}.secondary{border:1px solid #354968;background:#152440;color:#e5edff;margin-top:10px}.google{display:flex;align-items:center;justify-content:center;gap:10px;border:1px solid #536684;background:#fff;color:#202938;margin-top:18px}.google-mark{font-weight:900;font-size:18px;color:#4285f4}.divider{display:flex;align-items:center;gap:12px;color:#8292ad;font-size:11px;margin:17px 0 2px}.divider:before,.divider:after{content:"";height:1px;background:#354968;flex:1}
+.msg{text-align:center;color:#8de3d8;font-size:12px;min-height:18px;margin-top:12px}.back{display:block;text-align:center;color:#aebbd1;text-decoration:none;font-size:13px;margin-top:18px}
+</style></head><body><div class="wrap">
+<a class="brand" href="index.html" style="color:inherit;text-decoration:none"><span class="mark">A</span><span>AOS STUDIO<small>ALL OS STUDIO</small></span></a>
+<div class="card"><div class="eyebrow">Welcome to your workspace</div><h1>Login to AOS Studio</h1><p class="sub">Sign in to continue.</p>
+<button class="google" id="googleLogin" type="button"><span class="google-mark">G</span>Continue with Google</button><div class="divider">OR CONTINUE WITH EMAIL</div><form id="loginForm"><label for="email">Email address</label><input id="email" type="email" placeholder="you@example.com" autocomplete="email" required>
+<label for="password">Password</label><input id="password" type="password" placeholder="Enter password" autocomplete="current-password" required minlength="6">
+<button class="primary" type="submit">Login</button></form>
+<button class="secondary" id="signup" type="button">Create an account</button><div class="msg" id="msg" aria-live="polite"></div>
+<p class="sub" style="margin:10px 0 0">Terms & Privacy information will be provided before account launch.</p></div>
+<a class="back" href="index.html">← Back to About AOS Studio</a></div>
+<script>
+document.getElementById('loginForm').addEventListener('submit',function(e){e.preventDefault();document.getElementById('msg').textContent='Login interface only — secure authentication is not connected yet.';});
+document.getElementById('signup').addEventListener('click',function(){document.getElementById('msg').textContent='Create Account screen will be developed next.';});
+document.getElementById('googleLogin').addEventListener('click',function(){document.getElementById('msg').textContent='Google sign-in UI is ready. Connect Firebase Authentication to enable real Google sign-in.';});
+</script></body></html>
